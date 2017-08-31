@@ -13,5 +13,3 @@ iDEP can recognize 159 types of common gene IDs from 111 species. It has a knowl
 Together with ultra-fast quantification methods like Kallisto or platforms like Galaxy, it is now possible to complete the analyses of RNA-seq data in hours, from raw sequences to pathways, on your laptop and under GUI.
 
 For feedbacks or data contributions (genes and GO mapping of any species), please contact us, or visit our homepage. Send us suggestions or any error message to help us improve iDEP.
-
-See quick demo here.
