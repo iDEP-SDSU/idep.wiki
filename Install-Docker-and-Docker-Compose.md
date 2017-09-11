@@ -10,3 +10,8 @@ Follow Instruction from this page: https://www.digitalocean.com/community/tutori
 
 https://docs.docker.com/engine/installation/linux/docker-ce/centos/
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-centos-7
+
+After Install docker-ce, docker deamon must be started. 
+```
+sudo systemctl start docker
+```
